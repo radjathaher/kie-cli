@@ -1,6 +1,6 @@
 [package]
 name = "kie"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "KIE AI CLI"
 repository = "https://github.com/radjathaher/kie-cli"
